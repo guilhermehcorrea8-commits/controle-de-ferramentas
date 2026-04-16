@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de Ferramentas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🔧 Controle de Ferramentas</h1>
+
+    <div class="box">
+        <input id="aluno" placeholder="Nome do aluno">
+        <input id="professor" placeholder="Nome do professor">
+        <input id="ferramenta" placeholder="Ferramenta">
+        <input id="quantidade" type="number" placeholder="Quantidade">
+
+        <button id="btnSalvar" class="btn">Registrar</button>
+        <button id="btnLimpar" class="btn-danger">Limpar</button>
+    </div>
+    <div id="painel"></div>
+    <input id="busca" placeholder="🔎 Buscar..." onkeyup="filtrar()">
+
+    <div class="acoes">
+        <button onclick="exportarCSV()" class="btn">Exportar CSV</button>
+    </div>
+
+    <h2>📋 Registros</h2>
+    <div id="lista"></div>
+
+    <script type="module" src="./app.js"></script>
+</body>
+
+</html>

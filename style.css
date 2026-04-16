@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #121212;
+  color: white;
+  text-align: center;
+}
+
+.box {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px auto;
+  width: 320px;
+}
+
+input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.btn {
+  background: #1db954;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.btn-danger {
+  background: #e53935;
+}
+
+table {
+  width: 95%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #1e1e1e;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #333;
+}
+
+th {
+  cursor: pointer;
+  background: #2c2c2c;
+}
+
+tr:hover {
+  background: #2a2a2a;
+}
+.vermelho {
+  background-color: #5a1a1a;
+}
+
+.verde {
+  background-color: #1b5e20;
+}
+
+#painel {
+  margin: 15px;
+  font-size: 18px;
+}
